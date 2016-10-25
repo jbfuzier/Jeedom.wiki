@@ -26,3 +26,4 @@ Plugins > Programmation > Scripts
 
 Ajouter
 
+![Config Picture](https://github.com/jbfuzier/Jeedom/raw/master/screenshots/jeedom_notification_lg.png)
