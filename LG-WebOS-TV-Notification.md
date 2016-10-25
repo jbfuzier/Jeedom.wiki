@@ -23,5 +23,6 @@
 
 ###Config in jeedom###
 Plugins > Programmation > Scripts
+
 Ajouter
 
