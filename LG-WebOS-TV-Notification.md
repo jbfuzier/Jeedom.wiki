@@ -21,3 +21,7 @@
 
 `chown www-data:www-data notification_tv.py`
 
+###Config in jeedom###
+Plugins > Programmation > Scripts
+Ajouter
+
